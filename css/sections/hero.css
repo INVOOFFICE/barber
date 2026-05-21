@@ -1,0 +1,113 @@
+.hero {
+  position: relative;
+  min-height: 860px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 72% 42%, rgba(214, 178, 87, 0.18), transparent 24%),
+    linear-gradient(90deg, rgba(5, 5, 4, 0.98) 0%, rgba(5, 5, 4, 0.79) 36%, rgba(5, 5, 4, 0.32) 64%, rgba(5, 5, 4, 0.88) 100%),
+    linear-gradient(to bottom, rgba(5, 5, 4, 0.18), rgba(5, 5, 4, 0.9)),
+    url("https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1800&q=90") center / cover;
+  transform: scale(1.04);
+  animation: heroDrift 18s ease-in-out infinite alternate;
+}
+
+.hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 54px;
+  align-items: center;
+  padding-top: 60px;
+}
+
+.hero-copy p {
+  max-width: 520px;
+  margin: 24px 0 34px;
+  font-size: 18px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hero-info {
+  display: grid;
+  gap: 18px;
+}
+
+.hero-info article {
+  border-left: 1px solid rgba(214, 178, 87, 0.55);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 14px 0 14px 18px;
+  background: linear-gradient(90deg, rgba(214, 178, 87, 0.08), transparent);
+}
+
+.hero-info span,
+.hero-info small {
+  display: block;
+  color: var(--muted);
+}
+
+.hero-info strong {
+  display: block;
+  margin: 6px 0;
+}
+
+.hero-copy .eyebrow,
+.hero-copy h1,
+.hero-copy p,
+.hero-actions,
+.hero-info article {
+  opacity: 0;
+  animation: riseIn 800ms ease forwards;
+}
+
+.hero-copy h1 { animation-delay: 120ms; }
+.hero-copy p { animation-delay: 230ms; }
+.hero-actions { animation-delay: 340ms; }
+.hero-info article:nth-child(1) { animation-delay: 360ms; }
+.hero-info article:nth-child(2) { animation-delay: 470ms; }
+.hero-info article:nth-child(3) { animation-delay: 580ms; }
+
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes heroDrift {
+  from { transform: scale(1.04) translate3d(0, 0, 0); }
+  to { transform: scale(1.09) translate3d(-18px, -10px, 0); }
+}
+
+@media (max-width: 920px) {
+  .hero {
+    min-height: 820px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-info {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 620px) {
+  .hero {
+    min-height: 760px;
+  }
+
+  .hero-copy p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,52 @@
+.review-grid {
+  display: grid;
+  grid-template-columns: 0.75fr 1fr 1fr 0.75fr;
+  gap: 20px;
+}
+
+.review-grid article {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 28px;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025)),
+    rgba(255, 255, 255, 0.035);
+}
+
+.review-grid p {
+  color: #eee4d4;
+}
+
+.review-grid h3 {
+  margin-top: 24px;
+  font-size: 16px;
+}
+
+.review-grid span,
+.review-grid small {
+  color: var(--gold);
+}
+
+.rating {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.rating strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 54px;
+}
+
+@media (max-width: 920px) {
+  .review-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+}

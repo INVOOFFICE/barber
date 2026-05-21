@@ -1,0 +1,53 @@
+.btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 24px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.24);
+  transition: transform 180ms ease, background 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: -70% -35%;
+  z-index: -1;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: translateX(-85%) rotate(18deg);
+  transition: transform 600ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.32);
+}
+
+.btn:hover::after {
+  transform: translateX(85%) rotate(18deg);
+}
+
+.btn-primary {
+  background: var(--gold-gradient);
+  color: #17120a;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.btn-light {
+  background: linear-gradient(135deg, #fff9ea, #eadbb8);
+  color: #17120a;
+}
+
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  border: 1px solid var(--line);
+}

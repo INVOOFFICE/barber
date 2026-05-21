@@ -1,0 +1,4 @@
+/* Reserved for future dialog and booking-confirmation components. */
+.modal {
+  display: none;
+}

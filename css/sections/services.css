@@ -1,0 +1,121 @@
+.services {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(214, 178, 87, 0.1), transparent 28%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.018), transparent 42%);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+}
+
+.service-card {
+  position: relative;
+  min-height: 455px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.105);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 30px;
+  background: #111;
+}
+
+.service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 0.94) 0%, rgba(0, 0, 0, 0.62) 38%, rgba(0, 0, 0, 0.12) 100%),
+    radial-gradient(circle at 20% 82%, rgba(214, 178, 87, 0.2), transparent 26%);
+}
+
+.service-card::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  z-index: 1;
+  border-radius: 17px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.13), transparent 34%, rgba(214, 178, 87, 0.12));
+  opacity: 0.32;
+  pointer-events: none;
+}
+
+.service-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-card h3,
+.service-card p,
+.service-card .price,
+.service-card .stars {
+  position: relative;
+  z-index: 2;
+}
+
+.service-card h3 {
+  font-size: 26px;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.65);
+}
+
+.service-card p {
+  max-width: 92%;
+  margin-bottom: 0;
+  color: rgba(247, 242, 232, 0.76);
+  font-size: 15px;
+}
+
+.price {
+  position: relative;
+  top: auto;
+  right: auto;
+  z-index: 2;
+  display: inline-flex;
+  align-self: flex-start;
+  width: fit-content;
+  border-radius: 999px;
+  margin-bottom: 2px;
+  padding: 10px 17px;
+  background: linear-gradient(135deg, #fffdf4, #e9dcc2);
+  color: #151008;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.34);
+}
+
+.stars {
+  display: block;
+  margin-top: -2px;
+  margin-bottom: 12px;
+  color: #fbbc04;
+  font-family: Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 1;
+  text-shadow:
+    0 1px 0 rgba(92, 62, 0, 0.3),
+    0 5px 16px rgba(0, 0, 0, 0.55),
+    0 0 18px rgba(251, 188, 4, 0.2);
+}
+
+@media (max-width: 920px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .service-card {
+    min-height: 360px;
+  }
+}

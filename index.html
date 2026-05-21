@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gvora - Salon Barbier</title>
+    <meta
+      name="description"
+      content="Site vitrine premium pour salon de coiffure et barbier moderne."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- Header component -->
+    <header class="site-header" data-header>
+      <div class="scroll-progress" data-scroll-progress></div>
+      <a class="brand" href="#home" aria-label="Gvora accueil">
+        <span class="brand-mark">g</span>
+        <span>gvora</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" data-nav>
+        <a href="#home">Accueil</a>
+        <a href="#about">A propos</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#blog">Reservation</a>
+      </nav>
+      <a
+        class="header-cta"
+        href="https://wa.me/34618642696?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20chez%20Gvora."
+        target="_blank"
+        rel="noopener"
+      >Reserver</a>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero section" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Coiffure homme</span>
+            <h1>Des coupes soignees pour hommes modernes.</h1>
+            <p>
+              Profitez de coupes precises, d'un entretien de barbe expert et de
+              services premium pour un style net, elegant et assure.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/34618642696?text=Bonjour%2C%20je%20souhaite%20prendre%20un%20rendez-vous%20chez%20Gvora."
+                target="_blank"
+                rel="noopener"
+              >Prendre rendez-vous</a>
+              <a class="btn btn-ghost" href="#services">Voir les services</a>
+            </div>
+          </div>
+
+          <aside class="hero-info" aria-label="Informations salon">
+            <article>
+              <span>Adresse</span>
+              <strong>123 Modern Street</strong>
+              <small>Centre-ville, NY 10001</small>
+            </article>
+            <article>
+              <span>Contact</span>
+              <strong>+1 555 212 4440</strong>
+              <small>hello@gvora.com</small>
+            </article>
+            <article>
+              <span>Horaires</span>
+              <strong>Lun - Ven : 9h - 20h</strong>
+              <small>Sam : 10h - 18h</small>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section class="section intro" id="about">
+        <div class="container">
+          <h2>Nous reinventons le soin masculin avec precision, savoir-faire, confiance et elegance intemporelle.</h2>
+          <div class="stats">
+            <article><strong data-count="18" data-suffix="+">18+</strong><span>Annees d'experience</span></article>
+            <article><strong data-count="20" data-suffix="+">20+</strong><span>Barbiers experts</span></article>
+            <article><strong data-count="5" data-suffix="K+">5K+</strong><span>Clients satisfaits</span></article>
+            <article><strong data-count="100" data-suffix="%">100%</strong><span>Precision garantie</span></article>
+          </div>
+
+          <div class="feature-split">
+            <div class="video-card">
+              <img
+                src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=90"
+                alt="Barbier qui coupe les cheveux d'un client"
+              />
+              <button class="play-btn" type="button" aria-label="Lire la video"></button>
+            </div>
+            <div class="feature-copy">
+              <span class="eyebrow">A propos de Gvora</span>
+              <h3>Un nouveau standard du soin masculin fonde sur la precision, le soin et le style.</h3>
+              <p>
+                Gvora a ete pense pour les hommes qui recherchent precision,
+                confiance et style raffine. Pour nous, le soin personnel est une forme
+                d'expression, entre technique moderne et savoir-faire intemporel.
+              </p>
+              <p>
+                Nos barbiers sont des professionnels formes, attentifs aux details,
+                a l'hygiene et au confort. Des coupes classiques aux styles modernes,
+                chaque service est realise avec soin et exigence.
+              </p>
+              <ul>
+                <li>Coupes precises adaptees a votre style</li>
+                <li>Entretien et dessin de barbe par des experts</li>
+                <li>Produits premium respectueux de la peau</li>
+                <li>Espace propre, moderne et confortable</li>
+                <li>Service personnalise pour chaque client</li>
+              </ul>
+              <a class="btn btn-primary" href="#services">Decouvrir nos services</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services section -->
+      <section class="section services" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Nos services</span>
+              <h2>Un soin precis, concu pour les hommes modernes.</h2>
+            </div>
+            <p>
+              Des coupes classiques a l'entretien detaille de la barbe, Gvora propose
+              des services professionnels pour affirmer votre style.
+            </p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <img src="assets/images/Precision Haircut.webp" alt="Coupe precision" />
+              <span class="price">39 $</span>
+              <span class="stars" aria-label="5 etoiles">★★★★★</span>
+              <h3>Coupe precision</h3>
+              <p>Coupes classiques, degrades et styles textures avec finition nette.</p>
+            </article>
+            <article class="service-card">
+              <img src="assets/images/Beard Grooming.webp" alt="Entretien de barbe" />
+              <span class="price">28 $</span>
+              <span class="stars" aria-label="5 etoiles">★★★★★</span>
+              <h3>Entretien de barbe</h3>
+              <p>Taille, dessin et soin expert pour une barbe propre et soignee.</p>
+            </article>
+            <article class="service-card">
+              <img src="assets/images/Luxury Shave.webp" alt="Rasage premium" />
+              <span class="price">40 $</span>
+              <span class="stars" aria-label="5 etoiles">★★★★★</span>
+              <h3>Rasage premium</h3>
+              <p>Rasage traditionnel a la serviette chaude avec soin premium.</p>
+            </article>
+            <article class="service-card">
+              <img src="assets/images/Hair Styling.webp" alt="Coiffage" />
+              <span class="price">45 $</span>
+              <span class="stars" aria-label="5 etoiles">★★★★★</span>
+              <h3>Coiffage</h3>
+              <p>Coiffage moderne ou classique avec produits professionnels.</p>
+            </article>
+            <article class="service-card">
+              <img src="assets/images/Facial Care.webp" alt="Soin du visage" />
+              <span class="price">25 $</span>
+              <span class="stars" aria-label="5 etoiles">★★★★★</span>
+              <h3>Soin du visage</h3>
+              <p>Nettoyage profond pour rafraichir la peau et ameliorer le confort.</p>
+            </article>
+            <article class="service-card">
+              <img src="assets/images/Kids Haircut.webp" alt="Coupe enfant" />
+              <span class="price">20 $</span>
+              <span class="stars" aria-label="5 etoiles">★★★★★</span>
+              <h3>Coupe enfant</h3>
+              <p>Coupes douces et stylees, pensees pour le confort des enfants.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience section -->
+      <section class="craft">
+        <div class="craft-bg">
+          <iframe
+            src="https://www.youtube.com/embed/iXWe5aaPtXc?autoplay=1&mute=1&controls=0&playsinline=1&rel=0&modestbranding=1&loop=1&playlist=iXWe5aaPtXc&start=2&end=68"
+            title="Video de fond Gvora"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            referrerpolicy="strict-origin-when-cross-origin"
+            aria-hidden="true"
+            tabindex="-1"
+          ></iframe>
+        </div>
+        <div class="container craft-content">
+          <span class="eyebrow">Pourquoi nous choisir</span>
+          <h2>Un service pense pour les hommes exigeants.</h2>
+          <p>
+            Nous combinons techniques precises, produits premium et ambiance detendue
+            pour sublimer votre style et votre confiance.
+          </p>
+          <div class="benefits">
+            <article><span>01</span><h3>Savoir-faire precis</h3><p>Chaque coupe et chaque rasage sont realises avec une attention experte aux details.</p></article>
+            <article><span>02</span><h3>Produits premium</h3><p>Nous utilisons des huiles, baumes et produits coiffants de haute qualite.</p></article>
+            <article><span>03</span><h3>Barbiers experts</h3><p>Nos coiffeurs apportent experience, maitrise et techniques modernes.</p></article>
+            <article><span>04</span><h3>Experience haut de gamme</h3><p>Detendez-vous dans un espace propre, elegant et concu pour votre confort.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing section -->
+      <section class="section pricing" id="booking">
+        <div class="container">
+          <div class="center-heading">
+            <span class="eyebrow">Tarifs</span>
+            <h2>Des prix simples. Un service premium.</h2>
+            <p>Choisissez la formule qui correspond a votre style.</p>
+          </div>
+          <div class="pricing-grid">
+            <article class="price-card">
+              <div class="icon">EC</div>
+              <h3>Coupe essentielle</h3>
+              <strong>$25</strong>
+              <p>Coupe classique avec finition nette.</p>
+              <ul><li>Coupe precision</li><li>Coiffage simple</li><li>Conseil inclus</li></ul>
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/34618642696?text=Bonjour%2C%20je%20souhaite%20reserver%20la%20formule%20Coupe%20essentielle%20a%2025%24."
+                target="_blank"
+                rel="noopener"
+              >Reserver</a>
+            </article>
+            <article class="price-card featured">
+              <div class="icon">SG</div>
+              <h3>Formule signature</h3>
+              <strong>$45</strong>
+              <p>Coupe, barbe et finition premium.</p>
+              <ul><li>Coupe precision</li><li>Taille et dessin de barbe</li><li>Produits coiffants premium</li></ul>
+              <a
+                class="btn btn-light"
+                href="https://wa.me/34618642696?text=Bonjour%2C%20je%20souhaite%20reserver%20la%20formule%20Signature%20a%2045%24."
+                target="_blank"
+                rel="noopener"
+              >Reserver</a>
+            </article>
+            <article class="price-card">
+              <div class="icon">EE</div>
+              <h3>Experience elite</h3>
+              <strong>$70</strong>
+              <p>Session complete de soin haut de gamme.</p>
+              <ul><li>Coupe et entretien de barbe</li><li>Rasage premium a la serviette chaude</li><li>Conseil style personnalise</li></ul>
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/34618642696?text=Bonjour%2C%20je%20souhaite%20reserver%20la%20formule%20Experience%20elite%20a%2070%24."
+                target="_blank"
+                rel="noopener"
+              >Reserver</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials section -->
+      <section class="section testimonials">
+        <div class="container">
+          <div class="center-heading">
+            <span class="eyebrow">Temoignages</span>
+            <h2>La confiance commence dans le fauteuil</h2>
+            <p>De vrais clients. De vraies transformations. Une vraie precision.</p>
+          </div>
+          <div class="review-grid">
+            <article class="rating"><span>G</span><strong>4.9</strong><small>289 avis clients</small></article>
+            <article><p>"J'ai essaye beaucoup de barbiers, mais Gvora est vraiment au-dessus. Le degrade etait parfait et les details incroyables."</p><h3>Ethan Cole</h3><span>Client</span></article>
+            <article><p>"Ma barbe n'a jamais ete aussi propre. Le service est calme, precis et professionnel du debut a la fin."</p><h3>Daniel Brooks</h3><span>Client</span></article>
+            <article class="rating"><span>Etoile</span><strong>5.0</strong><small>382 avis clients</small></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking section -->
+      <section class="section booking-section" id="blog">
+        <div class="container">
+          <div class="booking-panel">
+            <div class="booking-visual">
+              <img src="assets/images/Luxury Shave.webp" alt="Rendez-vous rasage premium" />
+              <div class="booking-visual-copy">
+                <h2>Votre prochain style commence ici</h2>
+                <p>Reservez votre rendez-vous aujourd'hui et repartez plus net, plus soigne et plus confiant.</p>
+                <a href="#services" class="service-link">Voir tous les services</a>
+                <a href="#booking-form" class="btn btn-primary">Confirmer la reservation</a>
+              </div>
+            </div>
+            <div class="booking-content">
+              <span class="eyebrow">Commencer</span>
+              <h2>Pret pour un style plus net ?</h2>
+              <p>
+                Reservez votre fauteuil chez Gvora et profitez d'un savoir-faire expert
+                adapte a votre style. Choisissez votre service, votre date, et validez
+                votre demande en quelques secondes.
+              </p>
+              <form class="booking-form" id="reservation-form">
+                <label>
+                  <span>Nom complet</span>
+                  <input type="text" name="nom" placeholder="Nom complet*" required />
+                </label>
+                <label>
+                  <span>Adresse email</span>
+                  <input type="email" name="email" placeholder="Adresse email*" required />
+                </label>
+                <label>
+                  <span>Numero de telephone</span>
+                  <input type="tel" name="tel" placeholder="Numero de telephone*" required />
+                </label>
+                <label>
+                  <span>Service souhaite</span>
+                  <div class="custom-select" data-custom-select>
+                    <input type="hidden" name="service" data-custom-select-value />
+                    <button
+                      class="custom-select-trigger"
+                      type="button"
+                      aria-haspopup="listbox"
+                      aria-expanded="false"
+                    >
+                      <span data-custom-select-label>Service souhaite*</span>
+                    </button>
+                    <ul class="custom-select-options" role="listbox" tabindex="-1">
+                      <li role="option" data-value="Coupe precision - 39 $">
+                        <span>Coupe precision</span>
+                        <strong>39 $</strong>
+                      </li>
+                      <li role="option" data-value="Entretien de barbe - 28 $">
+                        <span>Entretien de barbe</span>
+                        <strong>28 $</strong>
+                      </li>
+                      <li role="option" data-value="Rasage premium - 40 $">
+                        <span>Rasage premium</span>
+                        <strong>40 $</strong>
+                      </li>
+                      <li role="option" data-value="Coiffage - 45 $">
+                        <span>Coiffage</span>
+                        <strong>45 $</strong>
+                      </li>
+                      <li role="option" data-value="Soin du visage - 25 $">
+                        <span>Soin du visage</span>
+                        <strong>25 $</strong>
+                      </li>
+                      <li role="option" data-value="Coupe enfant - 20 $">
+                        <span>Coupe enfant</span>
+                        <strong>20 $</strong>
+                      </li>
+                    </ul>
+                  </div>
+                </label>
+                <label>
+                  <span>Date souhaitee</span>
+                  <input type="date" name="date" placeholder="Date souhaitee*" required />
+                </label>
+                <label>
+                  <span>Heure souhaitee</span>
+                  <input type="time" name="heure" required />
+                </label>
+                <label>
+                  <span>Message</span>
+                  <input type="text" name="message" placeholder="Message" />
+                </label>
+                <button class="btn btn-primary" id="btn-envoyer" type="submit">Envoyer le message</button>
+              </form>
+              <p class="booking-note">
+                Votre demande sera envoyee directement par WhatsApp avec les
+                informations de reservation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer component -->
+    <footer class="footer" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="#home"><span class="brand-mark">g</span><span>gvora</span></a>
+          <p>Gvora est un salon de soin masculin moderne qui associe coupes precises, soin expert de la barbe et experience barbier raffinee.</p>
+        </div>
+        <div>
+          <h3>Liens rapides</h3>
+          <a href="#home">Accueil</a>
+          <a href="#about">A propos</a>
+          <a href="#services">Services</a>
+          <a href="#booking">Tarifs</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>+1 555 212 4440</p>
+          <p>hello@gvora.com</p>
+          <p>123 Modern Street, New York</p>
+        </div>
+        <form class="newsletter">
+          <h3>Restez informe</h3>
+          <label>
+            <span>Adresse email</span>
+            <input type="email" placeholder="Adresse email" required />
+          </label>
+          <button class="btn btn-primary" type="submit">Me notifier</button>
+        </form>
+      </div>
+      <div class="container footer-bottom">
+        <span>(c) 2026 Gvora. Tous droits reserves.</span>
+        <span>Politique de confidentialite · Conditions generales</span>
+      </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+    <script src="gvora-reservation.js"></script>
+  </body>
+</html>

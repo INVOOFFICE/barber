@@ -1,0 +1,29 @@
+.service-card,
+.benefits article,
+.price-card,
+.review-grid article {
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.22);
+  transition: transform 260ms ease, border-color 260ms ease, box-shadow 260ms ease;
+  will-change: transform;
+}
+
+.service-card:hover,
+.benefits article:hover,
+.review-grid article:hover {
+  border-color: rgba(214, 178, 87, 0.42);
+  box-shadow:
+    0 30px 95px rgba(0, 0, 0, 0.38),
+    0 0 0 1px rgba(214, 178, 87, 0.08) inset;
+}
+
+.service-card img,
+.booking-visual img,
+.video-card img {
+  transition: transform 650ms ease, filter 650ms ease;
+}
+
+.service-card:hover img,
+.video-card:hover img {
+  transform: scale(1.06);
+  filter: contrast(1.05) saturate(1.04);
+}
