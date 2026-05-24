@@ -133,22 +133,36 @@
 }
 
 .booking-form input,
+.booking-form select,
+.booking-form textarea,
 .custom-select-trigger {
   width: 100%;
   height: 54px;
-  border: 1px solid rgba(255, 255, 255, 0.32);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 999px;
   padding: 0 22px;
-  background: rgba(12, 12, 11, 0.32);
-  color: var(--text);
-  font-weight: 800;
+  background: rgba(12, 12, 11, 0.24);
+  color: rgba(247, 242, 232, 0.72);
+  font-weight: 600;
   outline: 2px solid transparent;
-  transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+  transition:
+    border-color 260ms ease,
+    box-shadow 260ms ease,
+    background 260ms ease,
+    color 260ms ease,
+    opacity 260ms ease;
   backdrop-filter: blur(8px);
 }
 
 .custom-select {
   position: relative;
+}
+
+.booking-form textarea {
+  min-height: 112px;
+  padding-block: 16px;
+  border-radius: 22px;
+  resize: vertical;
 }
 
 .custom-select-trigger {
@@ -159,13 +173,19 @@
   text-align: left;
 }
 
+.custom-select-trigger span {
+  color: rgba(247, 242, 232, 0.64);
+  opacity: 0.72;
+  transition: color 260ms ease, opacity 260ms ease;
+}
+
 .custom-select-trigger::after {
   content: "";
   width: 9px;
   height: 9px;
   margin-left: 14px;
-  border-right: 2px solid var(--text);
-  border-bottom: 2px solid var(--text);
+  border-right: 2px solid rgba(247, 242, 232, 0.58);
+  border-bottom: 2px solid rgba(247, 242, 232, 0.58);
   transform: rotate(45deg) translateY(-2px);
   transition: transform 180ms ease, border-color 180ms ease;
 }
@@ -173,7 +193,13 @@
 .custom-select.is-open .custom-select-trigger {
   border-color: rgba(214, 178, 87, 0.9);
   background: rgba(18, 16, 13, 0.82);
+  color: var(--text);
   box-shadow: 0 0 0 6px rgba(214, 178, 87, 0.14);
+}
+
+.custom-select.is-open .custom-select-trigger span {
+  color: var(--text);
+  opacity: 1;
 }
 
 .custom-select.is-open .custom-select-trigger::after {
@@ -241,16 +267,39 @@
   color: #151008;
 }
 
-.booking-form input::placeholder {
+.booking-form input::placeholder,
+.booking-form textarea::placeholder {
+  color: rgba(247, 242, 232, 0.62);
+  opacity: 0.7;
+  transition: color 260ms ease, opacity 260ms ease;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus,
+.custom-select-trigger:focus,
+.newsletter input:focus {
+  border-color: rgba(214, 178, 87, 0.86);
+  background: rgba(18, 16, 13, 0.72);
+  color: var(--text);
+  box-shadow:
+    0 0 0 6px rgba(214, 178, 87, 0.13),
+    0 12px 34px rgba(0, 0, 0, 0.22);
+}
+
+.booking-form input:focus::placeholder,
+.booking-form textarea:focus::placeholder {
+  color: rgba(247, 242, 232, 0.92);
+  opacity: 0.92;
+}
+
+.custom-select-trigger:focus span {
   color: var(--text);
   opacity: 1;
 }
 
-.booking-form input:focus,
-.custom-select-trigger:focus,
-.newsletter input:focus {
-  border-color: rgba(214, 178, 87, 0.78);
-  box-shadow: 0 0 0 6px rgba(214, 178, 87, 0.12);
+.custom-select-trigger:focus::after {
+  border-color: var(--accent);
 }
 
 .booking-form .btn {
@@ -271,6 +320,17 @@
   line-height: 1.45;
 }
 
+.booking-visual-copy p,
+.booking-content > p,
+.booking-note {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
 .newsletter input {
   width: 100%;
   height: 44px;
@@ -278,10 +338,30 @@
   border: 0;
   border-radius: 999px;
   padding: 0 18px;
+  background: rgba(247, 242, 232, 0.84);
+  color: rgba(21, 16, 8, 0.72);
+  outline: 2px solid transparent;
+  transition:
+    background 260ms ease,
+    color 260ms ease,
+    outline-color 260ms ease,
+    box-shadow 260ms ease;
+}
+
+.newsletter input::placeholder {
+  color: rgba(21, 16, 8, 0.54);
+  opacity: 0.72;
+  transition: color 260ms ease, opacity 260ms ease;
+}
+
+.newsletter input:focus {
   background: var(--text);
   color: #151008;
-  outline: 2px solid transparent;
-  transition: outline-color 180ms ease, box-shadow 180ms ease;
+}
+
+.newsletter input:focus::placeholder {
+  color: rgba(21, 16, 8, 0.8);
+  opacity: 0.95;
 }
 
 .newsletter .btn {

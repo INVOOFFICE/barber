@@ -5,6 +5,7 @@
 
 const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzl5Kwy5x-mJbDpQhPPzO3yZret6O6UsT3C1wi-ftKmlSQN9J89SY8ahJQ55KF1pU5SSA/exec";
 // Remplace par ton URL apres deploiement du Apps Script si besoin.
+const WHATSAPP_NUMBER = "212630230803";
 
 const initReservationForm = () => {
   const form = document.getElementById("reservation-form");
@@ -29,7 +30,7 @@ const initReservationForm = () => {
       message: form.querySelector('[name="message"]').value.trim(),
     };
 
-    if (!data.nom || !data.email || !data.service || !data.date || !data.heure) {
+    if (!data.nom || !data.email || !data.tel || !data.service || !data.date || !data.heure) {
       showToast("Veuillez remplir tous les champs obligatoires.", "error");
       if (!data.service) openServiceSelect(form);
       return;
@@ -50,7 +51,8 @@ const initReservationForm = () => {
       console.info("Reponse Apps Script", responseText || "(reponse vide)");
 
       if (isSuccessfulResponse(res, result)) {
-        showToast("Reservation confirmee ! Un email vous a ete envoye.", "success");
+        showToast("Reservation confirmee ! Ouverture de WhatsApp.", "success");
+        openWhatsappReservation(data);
         form.reset();
         resetServiceSelect(form);
       } else {
@@ -103,6 +105,40 @@ function parseAppsScriptResponse(responseText) {
 
 function isSuccessfulResponse(res, result) {
   return res.ok;
+}
+
+function openWhatsappReservation(data) {
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildWhatsappMessage(data))}`;
+  const popup = window.open(url, "_blank");
+
+  if (popup) {
+    popup.opener = null;
+  } else {
+    window.location.href = url;
+  }
+}
+
+function buildWhatsappMessage(data) {
+  return [
+    "Bonjour, je souhaite confirmer une reservation chez Gvora.",
+    "",
+    `Nom complet: ${data.nom}`,
+    `Email: ${data.email}`,
+    `Telephone: ${data.tel}`,
+    `Service souhaite: ${data.service}`,
+    `Date souhaitee: ${formatReservationDate(data.date)}`,
+    `Heure souhaitee: ${data.heure}`,
+    `Message: ${data.message || "Aucun message"}`,
+  ].join("\n");
+}
+
+function formatReservationDate(value) {
+  if (!value) return "";
+
+  const [year, month, day] = value.split("-");
+  if (!year || !month || !day) return value;
+
+  return `${day}/${month}/${year}`;
 }
 
 function openServiceSelect(form) {

@@ -19,12 +19,12 @@ const CONFIG = {
 
 // ─── SERVICES & DURÉES ───────────────────────────────────────
 const SERVICES_INFO = {
-  "Coupe Homme":          { duree: 30, prix: "80 DH"  },
-  "Taille Barbe":         { duree: 20, prix: "50 DH"  },
-  "Coupe + Barbe":        { duree: 45, prix: "120 DH" },
-  "Rasage Traditionnel":  { duree: 30, prix: "70 DH"  },
-  "Soin Visage":          { duree: 40, prix: "100 DH" },
-  "Forfait VIP":          { duree: 90, prix: "250 DH" },
+  "Coupe Homme":          { duree: 30, prix: "80 dh"  },
+  "Taille Barbe":         { duree: 20, prix: "50 dh"  },
+  "Coupe + Barbe":        { duree: 45, prix: "120 dh" },
+  "Rasage Traditionnel":  { duree: 30, prix: "70 dh"  },
+  "Soin Visage":          { duree: 40, prix: "100 dh" },
+  "Forfait VIP":          { duree: 90, prix: "250 dh" },
 };
 
 // ─── SETUP SHEET (à lancer UNE seule fois manuellement) ──────
